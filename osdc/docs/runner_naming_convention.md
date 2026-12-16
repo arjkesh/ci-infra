@@ -44,7 +44,7 @@ Defs live in `modules/arc-runners/defs/` (CPU runners + A100 GPU + release defs)
 | `mt-l-x86iavx512-8-16` | Meta, Linux, x86 Intel AVX-512, 8 vCPU, 16 GiB |
 | `mt-l-arm64g3-16-62` | Meta, Linux, ARM64 Graviton 3, 16 vCPU, 62 GiB |
 | `nv-l-x86aavx2-48-192-a10g-4` | NVIDIA, Linux, x86 AMD AVX2, 48 vCPU, 192 GiB, 4x A10G GPUs |
-| `nv-l-arm64grace-64-850-gb300-4` | NVIDIA, Linux, ARM64 NVIDIA Grace, 64 vCPU, 850 GiB, 4x GB300 GPUs |
+| `nv-l-arm64grace-16-200-gb300` | NVIDIA, Linux, ARM64 NVIDIA Grace, 16 vCPU, 200 GiB, 1x GB300 GPU |
 | `c-mt-l-x86iavx512-8-16` | **Canary**, Meta, Linux, x86 Intel AVX-512, 8 vCPU, 16 GiB |
 | `mt-rel-l-arm64g3-44-340` | Meta, **Release**, Linux, ARM64 Graviton 3, 44 vCPU, 340 GiB |
 | `mt-rel-l-x86iavx512-44-340` | Meta, **Release**, Linux, x86 Intel AVX-512, 44 vCPU, 340 GiB |
